@@ -256,4 +256,4 @@ VoiceAgent/
 ## License
 
 Educational project  
-Developed by **Ishan Rahul Surdi | 2025
+Developed by Ishan Rahul Surdi | 2025
